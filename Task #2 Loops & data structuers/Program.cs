@@ -116,13 +116,13 @@ namespace Task__2_Loops___data_structuers
             //- Output: [0, 1]
             //- Explanation: Because nums[0] +nums[1] == 9, we return [0, 1].
 
-            //int[] nums = [2, 7, 11, 15,6,12,90,10];
+            //int[] nums = [2, 7, 11, 15, 6, 12, 90, 10];
             //int target = 16;
             //int[] indicies = new int[2];
 
             //for (int i = 0; i < nums.Length; i++)
             //{
-            //    for (int j = i+1; j < nums.Length; j++)
+            //    for (int j = i + 1; j < nums.Length; j++)
             //    {
             //        if (nums[i] + nums[j] == target)
             //        {
@@ -133,11 +133,9 @@ namespace Task__2_Loops___data_structuers
             //    }
             //}
 
-            //foreach (int n in indicies )
-            //{
-            //Console.WriteLine($"the result is : [{n}]");
 
-            //}
+            //Console.WriteLine($"the result is : [{indicies[0]}, {indicies[1]}]");
+
 
 
             #endregion
